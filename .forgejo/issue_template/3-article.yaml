@@ -1,0 +1,28 @@
+name: Proposer un article ou une correction
+about: Encyclopédie des communs, Vigie, Archives. Sources vérifiables demandées.
+title: "[Article] "
+labels: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Ce ticket est public.** Respect des personnes, sources vérifiables, attribution et droit de réponse : voir la charte (charte-contributions-wiki.html).
+        Les sujets médicaux, juridiques, politiques ou concernant des mineurs demandent une validation humaine avant toute publication.
+  - type: input
+    id: page
+    attributes:
+      label: Page concernée (ou nouveau sujet)
+    validations:
+      required: true
+  - type: textarea
+    id: texte
+    attributes:
+      label: Texte proposé ou correction
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources (liens, ouvrages, pages)
+    validations:
+      required: true

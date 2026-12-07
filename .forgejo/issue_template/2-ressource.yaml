@@ -1,0 +1,28 @@
+name: Proposer une ressource pour la médiathèque
+about: Un livre, un site, un outil libre, une archive.
+title: "[Ressource] "
+labels: []
+body:
+  - type: markdown
+    attributes:
+      value: "**Ce ticket est public.** Indique d'où vient la ressource et sous quelle licence elle est diffusée, si tu le sais."
+  - type: input
+    id: titre
+    attributes:
+      label: Nom de la ressource
+    validations:
+      required: true
+  - type: input
+    id: lien
+    attributes:
+      label: Lien vers la source
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: À quoi sert-elle ?
+  - type: input
+    id: licence
+    attributes:
+      label: Licence ou conditions de réutilisation (si connues)

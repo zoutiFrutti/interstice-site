@@ -1,0 +1,15 @@
+# Publication sur Framagit Pages (GitLab) : copie le site tel quel dans public/.
+# Aucune construction, aucune dépendance : le dépôt EST le site.
+pages:
+  stage: deploy
+  image: alpine:3.20
+  script:
+    - mkdir .public
+    - cp -r ./* .public
+    - rm -rf public
+    - mv .public public
+  artifacts:
+    paths:
+      - public
+  rules:
+    - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH

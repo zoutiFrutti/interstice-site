@@ -1,0 +1,36 @@
+name: Proposer un besoin ou un partage
+about: Entraide, lieux, outils, savoirs. Tout est public, un pseudo suffit.
+title: "[Proposition] "
+labels: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Ce ticket est public.** N'indique ni nom complet, ni adresse précise, ni téléphone, ni donnée personnelle, pour toi comme pour les autres.
+        Ta proposition est relue avant d'être reprise sur le site.
+  - type: textarea
+    id: besoin
+    attributes:
+      label: De quoi as-tu besoin ?
+      placeholder: Un lieu, des outils, une idée…
+  - type: textarea
+    id: partage
+    attributes:
+      label: Qu'est-ce que tu peux partager ?
+      placeholder: Une compétence, du temps, du matériel…
+  - type: dropdown
+    id: categorie
+    attributes:
+      label: Catégorie
+      options:
+        - Idées et projets
+        - Lieux et espaces
+        - Entraide
+        - Savoirs et ateliers
+        - Culture et création
+        - Matériel et ressources
+  - type: input
+    id: secteur
+    attributes:
+      label: Où ? (secteur général, facultatif)
+      placeholder: "Ex. : Gaillac et alentours"
